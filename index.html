@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#103B35">
+<title>HAEMI. — 자기소개</title>
+<style>
+:root {
+  --green:#103B35; --night:#152C50; --blue:#2459FF; --lime:#B5EF43; --ivory:#F5FFE8;
+  --gutter:clamp(1.1rem,5vw,5rem);
+}
+* { box-sizing:border-box }
+html { scroll-behavior:smooth }
+body { margin:0; background:var(--ivory); color:var(--green); font:1rem/1.6 system-ui,'Apple SD Gothic Neo','Malgun Gothic',sans-serif; word-break:keep-all }
+a { color:inherit }
+a:focus-visible { outline:3px solid currentColor; outline-offset:4px }
+header,footer { display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; padding:1rem var(--gutter) }
+header { min-height:76px }
+.brand { font-size:1.45rem; font-weight:950; letter-spacing:-.085em; text-decoration:none }
+nav { display:flex; gap:.35rem clamp(.7rem,2vw,2rem); flex-wrap:wrap }
+nav a, footer a { font-size:.875rem; font-weight:800; text-decoration:none }
+nav a:hover,footer a:hover { text-decoration:underline; text-underline-offset:.3em }
+.hero { background:var(--green); color:var(--ivory); padding:clamp(2.3rem,5vw,5rem) var(--gutter); display:grid; grid-template-columns:1fr 1fr; gap:clamp(1.5rem,3vw,4rem); align-items:center }
+.hero-copy { min-width:0 }
+h1,h2,p,figure { margin:0 }
+h1,h2 { font-family:'Arial Black',system-ui,sans-serif; font-weight:950; line-height:.86; letter-spacing:-.085em }
+h1 { font-size:clamp(4rem,12vw,14rem); color:var(--lime); margin-left:-.055em }
+.hero p { font-size:clamp(1.05rem,1.65vw,1.45rem); margin:1.6rem 0 1.8rem }
+.pill { display:inline-block; border:1px solid currentColor; border-radius:50px; padding:.65rem 1.15rem; text-decoration:none; font-weight:750 }
+.pill:hover { color:var(--green); background:var(--lime); border-color:var(--lime) }
+figure { border:1px solid var(--ivory); background:var(--blue); border-radius:1.25rem; overflow:hidden }
+figure svg { display:block; width:100%; height:auto }
+.float { animation:float 5s ease-in-out infinite }
+.spark { animation:spark 3.5s ease-in-out infinite; transform-box:fill-box; transform-origin:center }
+.late { animation-delay:-1.7s }
+@keyframes float { 50% { transform:translateY(-12px) } }
+@keyframes spark { 50% { opacity:.55; transform:scale(.78) } }
+.section { padding:clamp(2.75rem,6vw,6rem) var(--gutter) }
+h2 { font-size:clamp(2.6rem,6.4vw,7.75rem); line-height:.95 }
+.about { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem 3rem; align-items:center }
+.about p { font-size:clamp(1.05rem,2vw,1.5rem) }
+.mbti { display:inline-block; background:var(--lime); border:1px solid var(--green); border-radius:50px; padding:.3rem .9rem; margin-bottom:.8rem; font-weight:850 }
+.hobbies { border-top:1px solid var(--green) }
+.hobby-list,.interest-list { list-style:none; padding:0; margin:1.6rem 0 0; display:grid; grid-template-columns:repeat(3,1fr); gap:.8rem }
+.hobby-list li { display:flex; flex-direction:column; gap:1.5rem; border:1px solid var(--green); border-radius:1rem; padding:1.3rem; font-weight:750; font-size:clamp(1rem,2vw,1.35rem) }
+.hobby-list svg { width:3rem; height:3rem; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round }
+.favorites { background:var(--night); color:var(--ivory); display:grid; grid-template-columns:1fr 1fr; gap:1.8rem 3rem; align-items:center }
+.favorites p + p { margin-top:.65rem }
+.favorites strong { color:var(--lime) }
+.colors { display:flex; gap:.55rem; margin-top:1.15rem; flex-wrap:wrap }
+.colors span { display:flex; align-items:center; gap:.45rem; border:1px solid #f5ffe87f; border-radius:50px; padding:.25rem .75rem }
+.colors i { display:block; width:.85rem; aspect-ratio:1; border:1px solid var(--ivory); border-radius:50%; background:var(--swatch) }
+.interests { background:var(--lime) }
+.interest-list li { border-top:2px solid currentColor; padding:.8rem 0; font-size:clamp(1rem,2vw,1.35rem); font-weight:750 }
+footer { border-top:1px solid var(--green) }
+@media(max-width:720px) {
+  .hero,.about,.favorites { grid-template-columns:1fr }
+  h1 { font-size:clamp(4rem,20vw,9rem) }
+  .hobby-list li { padding:.8rem; gap:.8rem }
+}
+@media(max-width:410px) {
+  .interest-list { grid-template-columns:1fr; gap:0 }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto }
+  .float,.spark { animation:none }
+}
+</style>
+</head>
+<body id="top">
+<header>
+  <a class="brand" href="#top" aria-label="HAEMI. 첫 화면">HAEMI.</a>
+  <nav aria-label="페이지 메뉴">
+    <a href="#about">ABOUT ME</a>
+    <a href="#hobbies">MY HOBBIES</a>
+    <a href="#favorites">MY FAVORITES</a>
+    <a href="#interests">MY INTERESTS</a>
+  </nav>
+</header>
+<main>
+  <section class="hero" aria-labelledby="title">
+    <div class="hero-copy">
+      <h1 id="title">HAEMI.</h1>
+      <p>동화 같은 세계를 좋아하는 Haemi입니다.</p>
+      <a class="pill" href="#about">자기소개 보기</a>
+    </div>
+    <figure>
+      <svg viewBox="0 0 620 520" role="img" aria-labelledby="art-title art-desc">
+        <title id="art-title">상상의 우주를 여행하는 캐릭터</title>
+        <desc id="art-desc">별 모양 안테나와 고리 달린 헬멧을 쓴 캐릭터가 파란 우주를 떠다닙니다.</desc>
+        <defs>
+          <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+            <path d="M32 0H0v32" fill="none" stroke="#F5FFE8" stroke-opacity=".16"/>
+          </pattern>
+          <path id="star" d="M0-20Q2-2 20 0Q2 2 0 20Q-2 2-20 0Q-2-2 0-20Z"/>
+          <clipPath id="planet"><circle cx="536" cy="113" r="49"/></clipPath>
+        </defs>
+        <path d="M0 0h620v520H0z" fill="#2459FF"/>
+        <path d="M0 0h620v520H0z" fill="url(#grid)"/>
+        <circle cx="303" cy="260" r="199" fill="#152C50" stroke="#F5FFE8" stroke-width="1.5"/>
+        <circle cx="303" cy="260" r="182" fill="none" stroke="#F5FFE8" stroke-opacity=".36" stroke-dasharray="2 8"/>
+        <ellipse cx="303" cy="260" rx="274" ry="88" transform="rotate(-23 303 260)" fill="none" stroke="#F5FFE8" stroke-width="1.5"/>
+        <g fill="#F5FFE8">
+          <circle cx="62" cy="231" r="3"/><circle cx="161" cy="105" r="3"/><circle cx="582" cy="273" r="3"/>
+          <circle cx="218" cy="428" r="3"/><circle cx="438" cy="177" r="3"/><circle cx="516" cy="430" r="3"/>
+          <circle cx="150" cy="290" r="2"/><circle cx="384" cy="96" r="2"/><circle cx="390" cy="411" r="2"/>
+          <g transform="translate(86 125)"><use href="#star" class="spark"/></g>
+          <g transform="translate(539 376)"><use href="#star" class="spark late"/></g>
+          <g transform="translate(453 70) scale(.55)"><use href="#star" class="spark"/></g>
+        </g>
+        <circle cx="536" cy="113" r="49" fill="#B5EF43" stroke="#152C50" stroke-width="3"/>
+        <path d="M477 106q65-47 113-38m-111 61q63-46 126-39m-124 58q70-46 127-38" clip-path="url(#planet)" fill="none" stroke="#103B35" stroke-width="2"/>
+        <circle cx="96" cy="395" r="34" fill="#F5FFE8" stroke="#152C50" stroke-width="3"/>
+        <ellipse cx="96" cy="395" rx="55" ry="12" transform="rotate(26 96 395)" fill="none" stroke="#B5EF43" stroke-width="3"/>
+        <g class="float">
+          <g transform="rotate(-8 310 270)" stroke="#152C50" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M207 341q-30 6-42-21l-12-26q-6-12 6-15 10-2 16 8l8 12-3-19q-2-11 8-13 8-2 12 9l11 29 23 10z" fill="#F5FFE8"/>
+            <path d="M399 315q33 1 46-23l9-24q5-11-5-15-10-4-15 6l-7 13 1-17q0-10-9-11-10-1-12 11l-7 28-18 13z" fill="#F5FFE8"/>
+            <path d="M246 371l-18 31q-8 18 12 24l26 4q13 2 17-11l13-36m40-7 11 36q4 14 18 12l25-4q18-4 11-19l-20-36" fill="#F5FFE8"/>
+            <path d="M250 294q-36 14-42 41-8 44 45 58 54 13 112-2 45-13 40-49-4-31-48-49z" fill="#B5EF43"/>
+            <path d="M271 342q39 16 81 0v25q-40 19-81 1z" fill="#103B35"/>
+            <path d="M301 165l-10-35" fill="none" stroke="#F5FFE8"/>
+            <g transform="translate(288 118) scale(1.15)"><use href="#star" fill="#B5EF43" stroke-width="2"/></g>
+            <path d="M188 237c0-59 51-84 120-84s123 29 123 83-54 87-123 87-120-28-120-86z" fill="#F5FFE8"/>
+            <path d="M182 211q-29 6-26 32 2 20 32 23m244-55q30 5 28 28-2 23-30 27" fill="#B5EF43"/>
+            <path d="M207 234c0-42 43-62 101-62s103 23 103 63-42 63-103 63-101-22-101-64z" fill="#103B35"/>
+            <path d="M231 217q10-16 28-24" fill="none" stroke="#F5FFE8"/>
+            <ellipse cx="282" cy="234" rx="9" ry="17" fill="#B5EF43" stroke="none"/>
+            <ellipse cx="342" cy="234" rx="9" ry="17" fill="#B5EF43" stroke="none"/>
+            <path d="M303 253q10 10 20 0" fill="none" stroke="#F5FFE8"/>
+            <path d="M160 239c-46 50 43 76 166 66 103-9 176-43 130-65" fill="none" stroke="#152C50" stroke-width="12"/>
+            <path d="M160 239c-46 50 43 76 166 66 103-9 176-43 130-65" fill="none" stroke="#B5EF43" stroke-width="6"/>
+          </g>
+        </g>
+      </svg>
+    </figure>
+  </section>
+
+  <section id="about" class="section about" aria-labelledby="about-title">
+    <h2 id="about-title">ABOUT ME</h2>
+    <div>
+      <span class="mbti">MBTI · INTP</span>
+      <p>안녕하세요, Haemi입니다. 환상적이고 동화 같은 작품을 좋아하고, 그래픽 디자인과 브랜드 디자인, 캐릭터와 일러스트에 관심이 있어요.</p>
+    </div>
+  </section>
+
+  <section id="hobbies" class="section hobbies" aria-labelledby="hobbies-title">
+    <h2 id="hobbies-title">MY HOBBIES</h2>
+    <ul class="hobby-list">
+      <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 16v-4a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v4M7 16a3 3 0 0 0-5 2v5h28v-5a3 3 0 0 0-5-2l-2 3H9Zm0 7v3m18-3v3"/></svg>집에서 쉬기</li>
+      <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="6" width="26" height="18" rx="3"/><path d="m13 11 7 4-7 4zm-2 17h10"/></svg>OTT 감상</li>
+      <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 16h26a13 13 0 0 1-26 0Zm8 13h10M11 12c-3-4 3-4 0-8m6 8c-3-4 3-4 0-8m6 8c-3-4 3-4 0-8"/></svg>맛집 탐방</li>
+    </ul>
+  </section>
+
+  <section id="favorites" class="section favorites" aria-labelledby="favorites-title">
+    <h2 id="favorites-title">MY FAVORITES</h2>
+    <div>
+      <p>디즈니와 픽사처럼 환상적이고 동화 같은 작품을 좋아해요.</p>
+      <p><strong>사랑, 용기, 성취</strong>를 느낄 수 있는 이야기에 끌려요.</p>
+      <div class="colors" aria-label="좋아하는 색상">
+        <span><i style="--swatch:var(--lime)" aria-hidden="true"></i>초록색</span>
+        <span><i style="--swatch:var(--blue)" aria-hidden="true"></i>파란색</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="interests" class="section interests" aria-labelledby="interests-title">
+    <h2 id="interests-title">MY INTERESTS</h2>
+    <ul class="interest-list">
+      <li>그래픽 디자인</li>
+      <li>브랜드 디자인</li>
+      <li>캐릭터 및 일러스트</li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <span class="brand">HAEMI.</span>
+  <a href="#top">맨 위로</a>
+</footer>
+</body>
+</html>
